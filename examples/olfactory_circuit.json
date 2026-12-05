@@ -1,0 +1,1525 @@
+{
+  "name": "olfactory_mushroom_body",
+  "description": "Sparse odor coding via divergent PN->KC expansion and global APL feedback inhibition.",
+  "metadata": {
+    "preset": "olfactory",
+    "apl_weight": -6.0,
+    "kc_count": 20
+  },
+  "neurons": [
+    {
+      "neuron_id": "ORN_0",
+      "group": "ORN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "neuron_id": "ORN_1",
+      "group": "ORN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        0.0,
+        1.0
+      ]
+    },
+    {
+      "neuron_id": "ORN_2",
+      "group": "ORN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        0.0,
+        2.0
+      ]
+    },
+    {
+      "neuron_id": "ORN_3",
+      "group": "ORN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        0.0,
+        3.0
+      ]
+    },
+    {
+      "neuron_id": "ORN_4",
+      "group": "ORN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        0.0,
+        4.0
+      ]
+    },
+    {
+      "neuron_id": "ORN_5",
+      "group": "ORN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        0.0,
+        5.0
+      ]
+    },
+    {
+      "neuron_id": "PN_0",
+      "group": "PN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        1.0,
+        0.0
+      ]
+    },
+    {
+      "neuron_id": "PN_1",
+      "group": "PN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "neuron_id": "PN_2",
+      "group": "PN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        1.0,
+        2.0
+      ]
+    },
+    {
+      "neuron_id": "PN_3",
+      "group": "PN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        1.0,
+        3.0
+      ]
+    },
+    {
+      "neuron_id": "PN_4",
+      "group": "PN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        1.0,
+        4.0
+      ]
+    },
+    {
+      "neuron_id": "PN_5",
+      "group": "PN",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 12.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        1.0,
+        5.0
+      ]
+    },
+    {
+      "neuron_id": "KC_00",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        0.0
+      ]
+    },
+    {
+      "neuron_id": "KC_01",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        0.3
+      ]
+    },
+    {
+      "neuron_id": "KC_02",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        0.6
+      ]
+    },
+    {
+      "neuron_id": "KC_03",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        0.8999999999999999
+      ]
+    },
+    {
+      "neuron_id": "KC_04",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        1.2
+      ]
+    },
+    {
+      "neuron_id": "KC_05",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        1.5
+      ]
+    },
+    {
+      "neuron_id": "KC_06",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        1.7999999999999998
+      ]
+    },
+    {
+      "neuron_id": "KC_07",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        2.1
+      ]
+    },
+    {
+      "neuron_id": "KC_08",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        2.4
+      ]
+    },
+    {
+      "neuron_id": "KC_09",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        2.6999999999999997
+      ]
+    },
+    {
+      "neuron_id": "KC_10",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        3.0
+      ]
+    },
+    {
+      "neuron_id": "KC_11",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        3.3
+      ]
+    },
+    {
+      "neuron_id": "KC_12",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        3.5999999999999996
+      ]
+    },
+    {
+      "neuron_id": "KC_13",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        3.9
+      ]
+    },
+    {
+      "neuron_id": "KC_14",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        4.2
+      ]
+    },
+    {
+      "neuron_id": "KC_15",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        4.5
+      ]
+    },
+    {
+      "neuron_id": "KC_16",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        4.8
+      ]
+    },
+    {
+      "neuron_id": "KC_17",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        5.1
+      ]
+    },
+    {
+      "neuron_id": "KC_18",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        5.3999999999999995
+      ]
+    },
+    {
+      "neuron_id": "KC_19",
+      "group": "KC",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -53.0,
+        "tau_m": 15.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.5
+      },
+      "role": "excitatory",
+      "position": [
+        2.0,
+        5.7
+      ]
+    },
+    {
+      "neuron_id": "APL_0",
+      "group": "APL",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -57.0,
+        "tau_m": 6.0,
+        "r_m": 10.0,
+        "refractory_ms": 1.5
+      },
+      "role": "inhibitory",
+      "position": [
+        2.5,
+        -1.0
+      ]
+    },
+    {
+      "neuron_id": "MBON_approach",
+      "group": "MBON",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 14.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        3.5,
+        1.0
+      ]
+    },
+    {
+      "neuron_id": "MBON_avoid",
+      "group": "MBON",
+      "model": "lif",
+      "params": {
+        "v_rest": -70.0,
+        "v_reset": -70.0,
+        "v_thresh": -55.0,
+        "tau_m": 14.0,
+        "r_m": 10.0,
+        "refractory_ms": 2.0
+      },
+      "role": "excitatory",
+      "position": [
+        3.5,
+        4.0
+      ]
+    }
+  ],
+  "synapses": [
+    {
+      "pre": "ORN_0",
+      "post": "PN_0",
+      "weight": 9.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "ORN_1",
+      "post": "PN_1",
+      "weight": 9.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "ORN_2",
+      "post": "PN_2",
+      "weight": 9.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "ORN_3",
+      "post": "PN_3",
+      "weight": 9.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "ORN_4",
+      "post": "PN_4",
+      "weight": 9.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "ORN_5",
+      "post": "PN_5",
+      "weight": 9.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_00",
+      "weight": 4.825,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_00",
+      "weight": 4.273,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_00",
+      "weight": 4.498,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_01",
+      "weight": 4.451,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_01",
+      "weight": 4.913,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_01",
+      "weight": 4.859,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_02",
+      "weight": 5.053,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_02",
+      "weight": 4.328,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_02",
+      "weight": 4.63,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_03",
+      "weight": 4.277,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_03",
+      "weight": 4.447,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_03",
+      "weight": 4.705,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_04",
+      "weight": 4.274,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_04",
+      "weight": 4.429,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_4",
+      "post": "KC_04",
+      "weight": 4.835,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_05",
+      "weight": 4.74,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_05",
+      "weight": 4.448,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_5",
+      "post": "KC_05",
+      "weight": 4.78,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_06",
+      "weight": 4.978,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_06",
+      "weight": 4.256,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_3",
+      "post": "KC_06",
+      "weight": 4.975,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_07",
+      "weight": 4.878,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_07",
+      "weight": 4.556,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_4",
+      "post": "KC_07",
+      "weight": 4.39,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_08",
+      "weight": 5.111,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_08",
+      "weight": 4.553,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_5",
+      "post": "KC_08",
+      "weight": 4.333,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_09",
+      "weight": 4.337,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_09",
+      "weight": 5.013,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_3",
+      "post": "KC_09",
+      "weight": 4.793,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_10",
+      "weight": 5.126,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_3",
+      "post": "KC_10",
+      "weight": 4.591,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_5",
+      "post": "KC_10",
+      "weight": 4.747,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_11",
+      "weight": 4.77,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_4",
+      "post": "KC_11",
+      "weight": 4.884,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_5",
+      "post": "KC_11",
+      "weight": 4.291,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_12",
+      "weight": 5.02,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_12",
+      "weight": 5.03,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_12",
+      "weight": 4.592,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_13",
+      "weight": 4.583,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_13",
+      "weight": 4.439,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_3",
+      "post": "KC_13",
+      "weight": 4.49,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_14",
+      "weight": 4.731,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_14",
+      "weight": 4.47,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_5",
+      "post": "KC_14",
+      "weight": 4.666,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_15",
+      "weight": 4.866,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_15",
+      "weight": 5.009,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_4",
+      "post": "KC_15",
+      "weight": 4.948,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_0",
+      "post": "KC_16",
+      "weight": 4.611,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_16",
+      "weight": 4.31,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_16",
+      "weight": 5.072,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_17",
+      "weight": 4.84,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_17",
+      "weight": 4.606,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_4",
+      "post": "KC_17",
+      "weight": 5.073,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_1",
+      "post": "KC_18",
+      "weight": 4.376,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_2",
+      "post": "KC_18",
+      "weight": 4.92,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_3",
+      "post": "KC_18",
+      "weight": 4.735,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_3",
+      "post": "KC_19",
+      "weight": 5.058,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_4",
+      "post": "KC_19",
+      "weight": 4.609,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "PN_5",
+      "post": "KC_19",
+      "weight": 4.447,
+      "delay_steps": 2,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_00",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_00",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_01",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_01",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_02",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_02",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_03",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_03",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_04",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_04",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_05",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_05",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_06",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_06",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_07",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_07",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_08",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_08",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_09",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_09",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_10",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_10",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_11",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_11",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_12",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_12",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_13",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_13",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_14",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_14",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_15",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_15",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_16",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_16",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_17",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_17",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_18",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_18",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_19",
+      "post": "APL_0",
+      "weight": 2.4,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "APL_0",
+      "post": "KC_19",
+      "weight": -6.0,
+      "delay_steps": 1,
+      "neurotransmitter": "GABA"
+    },
+    {
+      "pre": "KC_00",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_01",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_02",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_03",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_04",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_05",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_06",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_07",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_08",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_09",
+      "post": "MBON_approach",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_10",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_11",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_12",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_13",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_14",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_15",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_16",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_17",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_18",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    },
+    {
+      "pre": "KC_19",
+      "post": "MBON_avoid",
+      "weight": 5.5,
+      "delay_steps": 1,
+      "neurotransmitter": "ACh"
+    }
+  ]
+}

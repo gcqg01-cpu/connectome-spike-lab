@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "connectome-spike-lab"
+version = "0.1.0"
+description = "Lightweight, deterministic spiking neural network and Drosophila micro-connectome simulator with pure-stdlib SVG plotting."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Gideon Quarz", email = "gcqg01@gmail.com" },
+]
+keywords = [
+    "computational-neuroscience",
+    "spiking-neural-network",
+    "connectome",
+    "drosophila",
+    "lif",
+    "izhikevich",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Bio-Informatics",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.urls]
+Homepage = "https://github.com/gcqg01-cpu/connectome-spike-lab"
+Repository = "https://github.com/gcqg01-cpu/connectome-spike-lab"
+
+[project.scripts]
+connectome-lab = "connectome_spike_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
